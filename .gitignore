@@ -1,0 +1,24 @@
+# Node / build
+node_modules
+dist
+.turbo
+.vite
+*.log
+*.err
+
+# Environment secrets
+.env
+.env.*
+smart-contracts/.env
+frontend/.env
+
+# Hardhat artifacts/cache
+smart-contracts/artifacts
+smart-contracts/cache
+smart-contracts/typechain
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.idea
+.vscode
